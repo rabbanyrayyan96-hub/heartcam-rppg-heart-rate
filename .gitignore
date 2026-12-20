@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+data/
+.~lock.*#
+*.~lock.*#
+
+# Local notes & AI tooling
+progresion.md
+progression.md
+.agents/
+.gemini/
+.claude/
+.cursor/
+.codex/
+.copilot/
+
+# Video besar tidak dimasukkan ke repo
+*.mp4
+*.avi
+*.mkv
+*.webm
